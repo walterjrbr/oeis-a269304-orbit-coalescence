@@ -10,7 +10,7 @@ The transformation is defined by
 T(n)=n+\frac{n}{\operatorname{gpf}(n)}+1,
 \]
 
-where $\operatorname{gpf}(n)$ denotes the greatest prime factor of $n$, with
+where \(\operatorname{gpf}(n)\) denotes the greatest prime factor of \(n\), with
 \[
 \operatorname{gpf}(1)=1.
 \]

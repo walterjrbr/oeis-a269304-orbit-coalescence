@@ -4,16 +4,13 @@
 
 This repository documents a computational experiment concerning the functional graph associated with OEIS A269304.
 
-The transformation is defined by
+The transformation is defined by:
 
-\[
-T(n)=n+\frac{n}{\operatorname{gpf}(n)}+1,
-\]
+`T(n) = n + n/gpf(n) + 1`
 
-where \(\operatorname{gpf}(n)\) denotes the greatest prime factor of \(n\), with
-\[
-\operatorname{gpf}(1)=1.
-\]
+where `gpf(n)` denotes the greatest prime factor of `n`, with:
+
+`gpf(1) = 1`
 
 The experiment investigates orbit intersections with the reference orbit starting at \(1\).
 

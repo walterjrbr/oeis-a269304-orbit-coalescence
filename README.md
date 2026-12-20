@@ -6,9 +6,9 @@ This repository documents a computational experiment concerning the functional g
 
 The transformation is defined by
 
-$$
+\[
 T(n)=n+\frac{n}{\operatorname{gpf}(n)}+1,
-$$
+\]
 
 where \(\operatorname{gpf}(n)\) denotes the greatest prime factor of \(n\), with
 
